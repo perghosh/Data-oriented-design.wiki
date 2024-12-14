@@ -57,7 +57,7 @@ Keeping human-readable data formats for inter-system communication will necessit
 Experienced developers can often assess the maintainability of a codebase by simply reading portions of it and evaluating how deeply the domain logic is intertwined with the underlying technology. This evaluation provides a strong indication of the challenges that may arise when working with the code.
 
 ## Let's get practical. How about using "string"?
-C++ string objects, such as std::string, are designed to efficiently manage text within code.
+C++ string objects, such as `std::string`, are designed to efficiently manage text within code.
 The `std::string` class exemplifies data-oriented design, offering a clear interface for string manipulation. It leverages a well-known data pattern that most C++ developers are familiar with.
 A sequence of bytes terminated by a null byte. `std::string` and many other string implementations are based on this null-terminated byte sequence pattern.  
 This pattern is CPU-friendly, cache-efficient, and easy to manipulate. Its extensive usage demonstrates the ease of reusing data-oriented code in various contexts. 
