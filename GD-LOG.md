@@ -41,18 +41,20 @@ TEST_CASE( "[logging] cvs logger", "[logging]" ) {
 }
 ```
 *output*
-|severity   |description                                                                                             |counter|from start|from previous|time text           |
-|-----------|--------------------------------------------------------------------------------------------------------|-------|----------|-------------|--------------------|
-|DEBUG      |DEBUG                                                                                                   |0      |80        |80           |00s:00ms:080us      |
-|INFORMATION|INFORMATION                                                                                             |1      |200       |120          |00s:00ms:200us      |
-|NONE       |Number =  1000                                                                                          |2      |236       |35           |00s:00ms:236us      |
-|NONE       |Number =  2000                                                                                          |3      |264       |28           |00s:00ms:264us      |
-|NONE       |Number =  3000                                                                                          |4      |289       |24           |00s:00ms:289us      |
-|NONE       |Number =  4000                                                                                          |5      |313       |24           |00s:00ms:313us      |
-|NONE       |Number =  5000                                                                                          |6      |338       |24           |00s:00ms:338us      |
-|NONE       |Number =  6000                                                                                          |7      |362       |24           |00s:00ms:362us      |
-|NONE       |Number =  7000                                                                                          |8      |385       |23           |00s:00ms:385us      |
-|DEBUG      |LOG_DEBUG with time                                                                                     |9      |407       |21           |00s:00ms:407us      |
-|DEBUG      |LOG_DEBUG one seconds later                                                                             |10     |1011163   |1010756      |01s:1011ms:1011163us|
+|severity   |description                |counter|from start|from previous|time text           |
+|-----------|---------------------------|-------|----------|-------------|--------------------|
+|DEBUG      |DEBUG                      |0      |80        |80           |00s:00ms:080us      |
+|INFORMATION|INFORMATION                |1      |200       |120          |00s:00ms:200us      |
+|NONE       |Number =  1000             |2      |236       |35           |00s:00ms:236us      |
+|NONE       |Number =  2000             |3      |264       |28           |00s:00ms:264us      |
+|NONE       |Number =  3000             |4      |289       |24           |00s:00ms:289us      |
+|NONE       |Number =  4000             |5      |313       |24           |00s:00ms:313us      |
+|NONE       |Number =  5000             |6      |338       |24           |00s:00ms:338us      |
+|NONE       |Number =  6000             |7      |362       |24           |00s:00ms:362us      |
+|NONE       |Number =  7000             |8      |385       |23           |00s:00ms:385us      |
+|DEBUG      |LOG_DEBUG with time        |9      |407       |21           |00s:00ms:407us      |
+|DEBUG      |LOG_DEBUG one seconds later|10     |1011163   |1010756      |01s:1011ms:1011163us|
+
+
 
 
