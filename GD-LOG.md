@@ -1,5 +1,7 @@
 ## Log samples
 
+Sample code on how to use logging in `gd` code
+
 *Get pointer to default logger*
 ```.cpp
 #include "gd_log_logger.h"
@@ -38,3 +40,18 @@ TEST_CASE( "[logging] cvs logger", "[logging]" ) {
    LOG_DEBUG("LOG_DEBUG one seconds later");
 }
 ```
+*output*
+|severity   |description                                                                                             |counter|from start|from previous|time text           |
+|-----------|--------------------------------------------------------------------------------------------------------|-------|----------|-------------|--------------------|
+|DEBUG      |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 DEBUG                      |0      |121       |121          |00s:00ms:121us      |
+|INFORMATION|C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 INFORMATION                |1      |268       |146          |00s:00ms:268us      |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  1000             |2      |318       |50           |00s:00ms:318us      |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  2000             |3      |354       |36           |00s:00ms:354us      |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  3000             |4      |384       |30           |00s:00ms:384us      |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  4000             |5      |6671      |6286         |00s:06ms:6671us     |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  5000             |6      |6738      |67           |00s:06ms:6738us     |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  6000             |7      |6765      |27           |00s:06ms:6765us     |
+|NONE       |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 Number =  7000             |8      |6790      |24           |00s:06ms:6790us     |
+|DEBUG      |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 LOG_DEBUG with time        |9      |6811      |21           |00s:06ms:6811us     |
+|DEBUG      |C:\dev\home\DOD\target\DOD\playground\PLAY_logger.cpp CATCH2_INTERNAL_TEST_4 LOG_DEBUG one seconds later|10     |1009349   |1002538      |01s:1009ms:1009349us|
+
