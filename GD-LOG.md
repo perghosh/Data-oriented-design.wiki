@@ -1,6 +1,6 @@
 ## Log samples
 
-Sample code on how to use logging in `gd` code
+Sample code on how to use logging in [GD code](https://github.com/perghosh/Data-oriented-design/blob/main/external/gd/gd_log_logger.h) code
 
 *Get pointer to default logger*
 ```.cpp
