@@ -14,7 +14,7 @@ Declarative code typically manages domain-specific logic. This code is often har
 Declarative logic might not be general-purpose code at all, that is often the goal. Browsers have HTML and CSS to display content, databases have SQL, programing editors might be configurable with XML or JSON, games often use LUA to script game logic.
 When developing software, it's crucial to consider future maintenance. C++ code, while powerful, can be notoriously difficult to modify. Each change often necessitates rebuilding and retesting the entire system. This makes it less ideal for integrating domain-specific logic directly into the language.
 
-### Imperative is not for the domain
+### Imperative and domain logic should be kept separate
 While some imperative code can be necessary for domain-specific logic, the aim should be to minimize it.  
 Imperative programming, which focuses on how to solve a problem, is the opposite of declarative programming, which focuses on what needs to be achieved. When using imperative code that serves a domain-specific context, it's crucial to maintain a clear separation between the two not mixing domain-specific into the imperative part.
 Imperative programming, which focuses on how to solve a problem, is largely the opposite of declarative programming, which focuses on what needs to be achieved.  
