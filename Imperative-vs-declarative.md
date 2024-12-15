@@ -29,4 +29,19 @@ The primary challenge with mixing code types is that without understanding the i
 
 #### It's not rocket science, you know...
 It shouldn’t be that difficult to understand though, some domains have incredibly steep learning curves. It takes years of focused study just to gain a basic understanding. How feasible is it for a developer to acquire the necessary knowledge to create practical software solutions in such complex areas? Other domains, while perhaps less complex, may necessitate separation due to factors like frequent changes, evolving regulations, or intricate dependencies. For instance, the sheer volume of interconnected threads in certain systems can make it nearly impossible for developers to fully grasp their relationships.  
-Or building applications for a wide audience demands a flexible approach. You must anticipate a variety of user needs and design the software to accommodate them. A one-size-fits-all solution is often not feasible, but maintaining multiple codebases for each customer is unsustainable.
+Or building applications for a wide audience demands a flexible approach. You must anticipate a variety of user needs and design the software to accommodate them. A one-size-fits-all solution is often not feasible, but maintaining multiple codebases for each customer is unsustainable.  
+
+#### Why is it so difficult to successfully land software projects?
+
+It's a given that developers know how to code, as their primary role is to create software solutions. However, they are not domain experts. Software projects, especially large-scale ones, often involve complex systems that are challenging to understand, even for experienced developers.  
+The skills required for successful software development vary widely, from language proficiency to architectural design.
+Simply learning a programming language is not sufficient for building large-scale software. Years of experience and a deep understanding of software architecture are essential.  
+For example: Microsoft Office has 350 millions lines of code, do you think they can ask chatgpt about best practices?  
+I would say that the biggest reason for failure is that not knowing your limitations and trusting the wrong source. Very few developers have been in situations where they needed to manage more than +100.000 lines of code.  
+  
+It should be obvious that developers know how to code, they code solutions for use in different domains. They are developers, not domain specialists.  
+Software projects are often large projects, it's much much harder to understand software from other developers compared to understand your own. And the skills for software developer vary a lot. Also it takes time to reach different levels in software development. Learning a language isn't that difficult, almost anyone with interest can learn a language in a year and produce something that works. Do this means that you know how to create large scale software?
+I would say that the biggest reason for failure is that not knowing your limitations and trusting the wrong source.
+For example: Microsoft Office has 350 millions lines of code, do you think they can ask chatgpt about best practices? Scaling software projects is not something you can search for and even if you try you might not like the answers you get. And most developers don't know how to do it. Very few developers have been in situations where they needed to manage only more than + 100.000 lines of code.  
+A balanced approach to software development, combining both declarative and imperative programming, is essential for long-term success. Overreliance on declarative tools, especially in teams with limited imperative programming experience, can lead to significant challenges.  
+
