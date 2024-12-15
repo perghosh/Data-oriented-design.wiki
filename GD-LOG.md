@@ -63,5 +63,44 @@ TEST_CASE( "[logging] cvs logger", "[logging]" ) {
 
 
 
+```cpp
+#define GD_LOG_SIMPLE
+#include "gd/gd_log_logger.h"
+#include "gd/gd_log_logger_define.h"
+#include "gd/gd_log_logger_printer.h"
+#include "gd/gd_log_logger_printer2.h"
 
+TEST_CASE( "[logging] hashtag logging", "[logging]" ) {
+   gd::log::logger<0>* plogger = gd::log::get_s();
+   plogger->clear();
+   plogger->append( std::make_unique<gd::log::printer_console>( std::string_view( "CONSOLE" ) ));
+
+   std::vector<std::string> vectorTag = { "one", "two", "three", "four", "five", "six", "seven", "eight" };
+
+   LOG_VERBOSE_RAW( gd::log::ascii().line( "=\n", 100 ) << "Print log message for added tag");
+   for( auto it : vectorTag )
+   {
+      plogger->tag_add( it );
+      LOG_DEBUG2( gd::log::tag("one"), "Print 1!");
+      LOG_DEBUG2( gd::log::tag("two"), "Print 2!");
+      LOG_DEBUG2( gd::log::tag("three"), "Print 3!");
+      LOG_DEBUG2( gd::log::tag("four"), "Print 4!");
+      LOG_DEBUG2( gd::log::tag("five"), "Print 5!");
+      LOG_DEBUG2( gd::log::tag("six"), "Print 6!");
+      LOG_DEBUG2( gd::log::tag("seven"), "Print 7!");
+      LOG_DEBUG2( gd::log::tag("eight"), "Print 8!");
+      plogger->tag_erase( it );
+   }
+   
+   auto vectorTag3 = vectorTag | std::views::take(3);
+   LOG_VERBOSE_RAW( gd::log::ascii().line( "=\n", 100 ) << "Print log message for added tag");
+   for( auto it : vectorTag3 )
+   {
+      plogger->tag_add( it );
+      LOG_DEBUG2( gd::log::tag("one"), "Print 1!");
+      LOG_DEBUG2( gd::log::tag("two"), "Print 2!");
+      LOG_DEBUG2( gd::log::tag("three"), "Print 3!");
+   }
+}
+```
 
