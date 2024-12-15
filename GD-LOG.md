@@ -61,7 +61,8 @@ TEST_CASE( "[logging] cvs logger", "[logging]" ) {
 | DEBUG | LOG_DEBUG with time | 9 | 396 | 21 | 00s:00ms:396us |
 | DEBUG | LOG_DEBUG one seconds later | 10 | 1015490 | 1015093 | 01s:15ms:490us |
 
-
+_____
+*Control what log messages are printed using tags*
 
 ```cpp
 #define GD_LOG_SIMPLE
