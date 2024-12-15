@@ -41,19 +41,20 @@ TEST_CASE( "[logging] cvs logger", "[logging]" ) {
 }
 ```
 *output*
-|severity   |description                |counter|from start|from previous|time text           |
-|-----------|---------------------------|-------|----------|-------------|--------------------|
-|DEBUG      |DEBUG                      |0      |80        |80           |00s:00ms:080us      |
-|INFORMATION|INFORMATION                |1      |200       |120          |00s:00ms:200us      |
-|NONE       |Number =  1000             |2      |236       |35           |00s:00ms:236us      |
-|NONE       |Number =  2000             |3      |264       |28           |00s:00ms:264us      |
-|NONE       |Number =  3000             |4      |289       |24           |00s:00ms:289us      |
-|NONE       |Number =  4000             |5      |313       |24           |00s:00ms:313us      |
-|NONE       |Number =  5000             |6      |338       |24           |00s:00ms:338us      |
-|NONE       |Number =  6000             |7      |362       |24           |00s:00ms:362us      |
-|NONE       |Number =  7000             |8      |385       |23           |00s:00ms:385us      |
-|DEBUG      |LOG_DEBUG with time        |9      |407       |21           |00s:00ms:407us      |
-|DEBUG      |LOG_DEBUG one seconds later|10     |1011163   |1010756      |01s:1011ms:1011163us|
+| severity | description | counter | from start | from previous | time text |
+|---|---|---|---|---|---|
+| DEBUG | DEBUG | 0 | 78 | 78 | 00s:00ms:078us |
+| INFORMATION | INFORMATION | 1 | 190 | 112 | 00s:00ms:190us |
+| NONE | Number =  1000 | 2 | 226 | 35 | 00s:00ms:226us |
+| NONE | Number =  2000 | 3 | 253 | 27 | 00s:00ms:253us |
+| NONE | Number =  3000 | 4 | 278 | 24 | 00s:00ms:278us |
+| NONE | Number =  4000 | 5 | 302 | 24 | 00s:00ms:302us |
+| NONE | Number =  5000 | 6 | 327 | 24 | 00s:00ms:327us |
+| NONE | Number =  6000 | 7 | 351 | 24 | 00s:00ms:351us |
+| NONE | Number =  7000 | 8 | 375 | 24 | 00s:00ms:375us |
+| DEBUG | LOG_DEBUG with time | 9 | 396 | 21 | 00s:00ms:396us |
+| DEBUG | LOG_DEBUG one seconds later | 10 | 1015490 | 1015093 | 01s:15ms:490us |
+
 
 
 
