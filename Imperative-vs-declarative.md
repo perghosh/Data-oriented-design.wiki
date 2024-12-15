@@ -20,3 +20,9 @@ Imperative programming, which focuses on how to solve a problem, is the opposite
 Imperative programming, which focuses on how to solve a problem, is largely the opposite of declarative programming, which focuses on what needs to be achieved.  
 A seemingly minor modification to imperative code, such as adding domain-specific logic, can unintentionally compromise its reusability. This can lead to significant consequences, potentially limiting the reuse of thousands of lines of code in other solutions.
 
+
+### How to destroy code
+
+General-purpose imperative code can easily be destroyed with domain-specific logic, leading to a significant risk of project failure. This common pitfall is often overlooked, but it can be identified early on by recognizing the signs of such entanglement. By proactively addressing this issue, you can prevent future problems and ensure project success. 
+
+The primary challenge with mixing code types is that without understanding the importance of separation, the problem often goes unnoticed. Even when the issue becomes apparent, identifying the root cause can be difficult, leading to a series of smaller problems without a clear solution.
