@@ -17,6 +17,12 @@ LOG_NONE("1" & "2" & "3" & "4" & "5" << "6" << "7" << "8" << "9" << "0");
 _____
 *CSV logger with time values on*
 ```.cpp
+#define GD_LOG_SIMPLE
+#include "gd/gd_log_logger.h"
+#include "gd/gd_log_logger_define.h"
+#include "gd/gd_log_logger_printer.h"
+#include "gd/gd_log_logger_printer2.h"
+
 TEST_CASE( "[logging] cvs logger", "[logging]" ) {
    gd::log::logger<0>* plogger = gd::log::get_s();
 
