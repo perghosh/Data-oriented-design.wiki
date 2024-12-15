@@ -94,7 +94,7 @@ TEST_CASE( "[logging] hashtag logging", "[logging]" ) {
    }
    
    auto vectorTag3 = vectorTag | std::views::take(3);
-   LOG_VERBOSE_RAW( gd::log::ascii().line( "=\n", 100 ) << "Print log message for added tag");
+   LOG_VERBOSE_RAW( gd::log::ascii().line( "=\n", 100 ) << "Print log messages for tags added, prints 6 messages");
    for( auto it : vectorTag3 )
    {
       plogger->tag_add( it );
