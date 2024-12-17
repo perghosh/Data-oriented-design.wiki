@@ -1,12 +1,15 @@
 ## Imperative vs declarative
 
-Distinguishing between declarative and imperative development is crucial. Separating code into these distinct parts is essential for maintainable software.
+*Distinguishing between declarative and imperative development is important but why?*  
+Another way to describe this is to clearly separate domain-specific logic from general-purpose code. This separation allows developers, who are proficient in coding, to focus on solving problems within their area of expertise.  
 
-Imperative developers focus on the 'how' of execution, optimizing for efficiency and hardware-level understanding. They provide the tools and infrastructure that enable declarative developers to focus on the 'what.'
+Requiring developers to deeply understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
 
-Declarative developers prioritize a concise and high-level approach, minimizing the amount of code required. They leverage declarative paradigms to express intent rather than procedural steps.
+This highlights the reason why it is so important to separate between imperative and declarative code.
+Developers who write imperative code should prioritize the work for writing declarative code as easy as possible.
+- **Declarative** = domain-specific logic, code that solves the "what"
+- **Imperative** = general-purpose code, code that solves the "how" 
 
-Mixing declarative and imperative styles within the same codebase can often lead to complexity and confusion.
 
 ### Declarative and the domain
 Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case. To write effective domain code, developers need a deep understanding of the domain itself. While this can be manageable for simple domains, it's less appealing for developers who often prefer coding over domain expertise.
