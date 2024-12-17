@@ -23,11 +23,11 @@ The ultimate success of this approach is demonstrated when domain experts, witho
 
 
 ### Declarative and the domain
-Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case. To write effective domain code, developers need a deep understanding of the domain itself. While this can be manageable for simple domains, it's less appealing for developers who often prefer coding over domain expertise.
+Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case. To write effective domain code, developers need a understanding of the domain itself. While this can be manageable for simple domains, it's less appealing for developers who prefer coding over domain expertise.
 
 Declarative logic might not be general-purpose code at all, that is often the goal. Browsers have HTML and CSS to display content, databases have SQL, programing editors might be configurable with XML or JSON. Scripting is another approach, like Lua and Python, are frequently used to implement game logic and scientific computations, respectively. These languages offer a flexible and efficient way to automate tasks and create dynamic applications.    
 
-When developing software, it's crucial to consider future maintenance. C++ code, while powerful, can be notoriously difficult to modify. Each change often necessitates rebuilding and retesting the entire system. This makes it less ideal for integrating domain-specific logic directly into the language.
+Developing software, it's important to consider future maintenance. Declarative programming paradigms should be easy and flexible to change, even end-users can sometimes adapt through declarative configurations.
 
 ### Imperative and domain logic should be kept separate
 Imperative programming, which focuses on how to solve a problem, is the opposite of declarative programming, which focuses on what needs to be achieved. When using imperative code that serves a domain-specific context, it's central to maintain a clear separation between the two not mixing domain-specific into the imperative part.
