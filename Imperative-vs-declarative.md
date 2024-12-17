@@ -3,7 +3,7 @@
 *Distinguishing between declarative and imperative development is important but why?*  
 Another way to describe this is to clearly separate domain-specific logic from general-purpose code. This separation allows developers, who are proficient in coding, to focus on solving problems within their area of expertise.  
 
-Requiring developers to deeply understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
+Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
 
 This highlights the reason why it is so important to separate between imperative and declarative code.
 Developers who write imperative code should prioritize the work for writing declarative code as easy as possible.
