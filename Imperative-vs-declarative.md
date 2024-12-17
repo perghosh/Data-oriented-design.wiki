@@ -10,6 +10,8 @@ Developers who write imperative code should prioritize the work for writing decl
 - **Declarative** = domain-specific logic, code that solves the "what"
 - **Imperative** = general-purpose code, code that solves the "how" 
 
+The ultimate success of this approach is demonstrated when domain experts, without requiring any specialized coding skills, can effectively configure the tools to achieve the desired outcomes within their specific domain. **Experts will be the best at what they do.**
+ools to solve what the software is built for.
 
 ### Declarative and the domain
 Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case. To write effective domain code, developers need a deep understanding of the domain itself. While this can be manageable for simple domains, it's less appealing for developers who often prefer coding over domain expertise.
