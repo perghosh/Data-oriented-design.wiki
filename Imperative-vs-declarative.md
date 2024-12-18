@@ -30,13 +30,10 @@ Declarative logic might not be general-purpose code at all, that is often the go
 Developing software, it's important to consider future maintenance. Declarative programming paradigms should be easy and flexible to change, even end-users can sometimes adapt through declarative configurations.
 
 ### Imperative and domain logic should be kept separate
-Imperative programming, which focuses on how to solve a problem, is the opposite of declarative programming, which focuses on what needs to be achieved. When using imperative code that serves a domain-specific context, it's central to maintain a clear separation between the two not mixing domain-specific into the imperative part.
-Imperative programming, which focuses on how to solve a problem, is largely the opposite of declarative programming, which focuses on what needs to be achieved.  
-A seemingly minor modification to imperative code, such as adding domain-specific logic, can unintentionally compromise its reusability. This can lead to significant consequences, potentially limiting the reuse of thousands of lines of code in other solutions.
-
+Imperative programming, which focuses on how to solve a problem, is the opposite of declarative programming, which focuses on what needs to be achieved. It's very important to know this because seemingly minor modification to imperative code, such as adding domain-specific logic, can unintentionally compromise its reusability.  
+Developers lacking the necessary skills to maintain general-purpose imperative code will destroy it, and this happens quickly.
 
 ### How to destroy code
-
 General-purpose imperative code can easily be destroyed with domain-specific logic, leading to a significant risk of project failure. This common pitfall is often overlooked, but it can be identified early on by recognizing the signs of such entanglement. By proactively addressing this issue, you can prevent future problems and ensure project success. 
 
 The primary challenge with mixing code types is that without understanding the importance of separation, the problem often goes unnoticed. Even when the issue becomes apparent, identifying the root cause can be difficult, leading to a series of smaller problems without a clear solution.
