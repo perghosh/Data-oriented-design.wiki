@@ -48,7 +48,9 @@ It's a given that developers know how to code, as their primary role is to creat
 The skills required for successful software development vary widely, from language proficiency to architectural design.
 Simply learning a programming language is not sufficient for building large-scale software. Years of experience and a deep understanding of software architecture are essential.  
 For example: Microsoft Office has 350 millions lines of code, do you think they can ask chatgpt about best practices?  
-I would say that the biggest reason for failure is that not knowing your limitations and trusting the wrong source. Very few developers have been in situations where they needed to manage more than +100.000 lines of code.  
-  
-A balanced approach to software development, combining both declarative and imperative programming, is essential for long-term success. Overreliance on declarative tools, especially in teams with limited imperative programming experience, can lead to significant challenges.  
 
+Programming is not so much about writing code, it's much more about manage code. Ask any developer about the time spent writing code, it's a small part.
+Think of it like building a house. Writing code is like laying bricks, but the real work lies in designing the blueprints, ensuring the foundation is strong, and making sure the house is safe and functional. Similarly, programming is more about the overall management and maintenance of the codebase than simply writing lines of code in some language. **The buyer is responsible for furnishing the house.**. It would be absurd if the builders were also responsible for furnishing the house.
+
+
+about learning some programming languages, languages are just one of the tools in the developer toolbox. Programming is about manage code in order to produce machine code that is the only thing that what the computer understands.
