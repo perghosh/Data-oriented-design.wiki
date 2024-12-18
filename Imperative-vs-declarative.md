@@ -7,7 +7,7 @@ Another way to describe this is to clearly separate domain-specific logic from g
 Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
 
 This highlights the reason why it is so important to separate between imperative and declarative code.
-Developers who write imperative code should prioritize the work for writing declarative code as easy as possible.
+Developers who write imperative code should prioritize solutions to simplify the work for writing declarative code and make that task as easy as possible.
 - **Declarative** = domain-specific logic, code that solves the "what"
 - **Imperative** = general-purpose code, code that solves the "how" 
 
