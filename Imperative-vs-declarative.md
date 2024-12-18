@@ -51,4 +51,4 @@ For example: Microsoft Office has 350 millions lines of code, do you think they 
 
 Programming is not so much about writing code, it's much more about manage code. Ask any developer about the time spent writing code, it's a small part.
 Think of it like building a house. Writing code is like laying bricks, but the real work lies in designing the blueprints, ensuring the foundation is strong, and making sure the house is safe and functional. Similarly, programming is more about the overall management and maintenance of the codebase than simply writing lines of code in some language.  
-**The buyer is responsible for furnishing the house.**. It would be absurd if the builders were also responsible for furnishing the house.
+**The buyer is responsible for furnishing the house.** It would be absurd if the builders were also responsible for furnishing the house.
