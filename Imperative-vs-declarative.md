@@ -34,9 +34,9 @@ Imperative programming, which focuses on how to solve a problem, is the opposite
 Developers lacking the necessary skills to maintain general-purpose imperative code will destroy it, and this happens quickly.
 
 ### How to destroy code
-General-purpose imperative code can easily be destroyed with domain-specific logic, leading to a significant risk of project failure. This common pitfall is often overlooked, but it can be identified early on by recognizing the signs of such entanglement. By proactively addressing this issue, you can prevent future problems and ensure project success. 
+General-purpose imperative code can easily be destroyed with domain-specific logic, and when this happens you are on the path to project failure or huge problems. This common pitfall is often overlooked, but it can be identified early on by recognizing the signs of such entanglement. By proactively addressing this issue, you can prevent future problems and ensure project success. 
 
-The primary challenge with mixing code types is that without understanding the importance of separation, the problem often goes unnoticed. Even when the issue becomes apparent, identifying the root cause can be difficult, leading to a series of smaller problems without a clear solution.
+The primary challenge with mixing code types (mix imperative and declarative) is that without understanding the importance of separation, the problem often goes unnoticed. Even when the issue becomes apparent, identifying the root cause can be difficult, leading to a series of smaller problems without a clear solution.
 
 #### It's not rocket science, you know...
 It shouldn’t be that difficult to understand though, some domains have incredibly steep learning curves. It takes years of focused study just to gain a basic understanding. How feasible is it for a developer to acquire the necessary knowledge to create practical software solutions in such complex areas? Other domains, while perhaps less complex, may necessitate separation due to factors like frequent changes, evolving regulations, or intricate dependencies. For instance, the sheer volume of interconnected threads in certain systems can make it nearly impossible for developers to fully grasp their relationships.  
