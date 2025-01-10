@@ -51,6 +51,7 @@ For example: Consider Microsoft Office, a behemoth with about 350 million lines 
 
 Working with undocumented declarative domain code can be extremely challenging and time-consuming. This is often because it requires knowledge beyond the typical developer skillset, such as domain-specific expertise. This mismatch in required knowledge can contribute significantly to developer burnout.
 
-Programming is not so much about writing code, it's much more about manage code. Ask any developer about the time spent writing code, it's a small part.
+Programming is not so much about writing code, it's much more about prioritizing how to manage code. Ask any developer about the time spent writing code, it's a small part.
+
 Think of it like building a house. Writing code is like laying bricks, but the real work lies in designing the blueprints, ensuring the foundation is strong, and making sure the house is safe and functional. Similarly, programming is more about the overall management and maintenance of the codebase than simply writing lines of code in some language.  
 **And the buyer is responsible for furnishing the house.** It would be absurd if the builders were also responsible for furnishing the house. How do you think the house value would have been affected if the builders had built the furniture into the walls?
