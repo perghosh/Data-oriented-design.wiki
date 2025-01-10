@@ -47,7 +47,9 @@ Or building applications for a wide audience demands a flexible approach. You mu
 It's a given that developers know how to code, as their primary role is to create software solutions. However, they are not domain experts. Software projects, especially large-scale ones, often involve complex systems that are challenging to understand, even for experienced developers.  
 The skills required for successful software development vary widely, from language proficiency to architectural design.
 Simply learning a programming language is not sufficient for building large-scale software. Years of experience and a deep understanding of software architecture are essential.  
-For example: Microsoft Office has 350 millions lines of code, do you think they can ask chatgpt about best practices?  
+For example: Consider Microsoft Office, a behemoth with about 350 million lines of code – easy to understand difficulties there. But complexity isn't solely a matter of scale. Highly mathematical code, even in small amounts (less than 50 lines), can be incredibly challenging to comprehend.
+
+Working with undocumented declarative domain code can be extremely challenging and time-consuming. This is often because it requires knowledge beyond the typical developer skillset, such as domain-specific expertise. This mismatch in required knowledge can contribute significantly to developer burnout.
 
 Programming is not so much about writing code, it's much more about manage code. Ask any developer about the time spent writing code, it's a small part.
 Think of it like building a house. Writing code is like laying bricks, but the real work lies in designing the blueprints, ensuring the foundation is strong, and making sure the house is safe and functional. Similarly, programming is more about the overall management and maintenance of the codebase than simply writing lines of code in some language.  
