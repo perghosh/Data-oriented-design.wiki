@@ -1,0 +1,70 @@
+## Imperative vs declarative
+
+*Distinguishing between declarative and imperative development is important but why?*  
+
+Imperative and Declarative are different programming paradigms, likely named differently to enhance clarity and emphasize their contrasting approaches.
+A similar and perhaps more intuitive concept is that of a producer and a consumer. The producer generates something, while the consumer utilizes it.
+
+Example:
+When you dine at a restaurant, you become a consumer of culinary creations and the restaurant's services. The restaurant itself acts as a consumer, buying ingredients from suppliers. 
+These suppliers, in turn, rely on producers like farmers and fishermen to provide the raw materials. This illustrates a chain of consumption, where each entity refines and 
+adds value to the product before passing it along. Importantly, within this chain, everyone plays dual roles as both consumers and producers.
+
+While the path of food from farm to table is relatively straightforward, comprehending the intricate journey of software development presents a significant challenge.
+Computers, at their core, operate on machine code, a language far from human understanding. To bridge this gap, a multi-layered refinement process is necessary.
+This involves a complex interplay between hardware, operating systems, development environments, components, applications, documentation, and ultimately, the end user. 
+Unlike the linear progression of food, software development involves intricate overlaps and feedback loops, making it a highly dynamic and non-linear process.
+
+Software refinement is also inherently costly and carries significant risks. Key considerations include technical debt, software usability, need for adaptations, effective knowledge transfer and documentation.
+
+Framing the software refinement process through the lenses of **imperative and declarative** approaches may help to get better understanding.
+Provide a valuable framework for decision-making at each step, helping to improve the final outcome.
+
+Consider a restaurant scenario: if a customer receives a cold dish, it would be unacceptable for them to interfere with the kitchen's operations by attempting to reheat it themselves.
+This not only disrupts the carefully coordinated efforts of the kitchen staff but also risks compromising the quality of the meals they produce. 
+Such individual actions, if repeated by multiple guests, would quickly lead to chaos. In a well-defined and optimized work process, if intervened, even with the best of intentions,
+can inadvertently disrupt the established flow and undermine the overall efficiency of the system.
+
+Codebases lacking a well-defined structure, riddled with numerous dependencies, or deeply intertwined with a complex domain are notoriously difficult to maintain.
+The primary challenge arises not from the code's inherent complexity, but from the intricate web of dependencies and the challenges of managing interactions between the various components that constitute the final system.
+
+#### Hacks
+Most developers knows about the term "hack". A 'hack' in programming typically refers to a solution applied inappropriately. The issue often lies not with the solution itself, but rather with its placement within the codebase.  
+
+## Moving parts, where to place logic, domain vs general code.
+
+Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
+
+While the terms 'declarative' and 'imperative' may not always provide a precise categorization, it highlights the importance of separating concerns within software systems.
+The concept of separating concerns within software systems is fundamental, regardless of domain complexity.
+
+This division of labor enhances structure, improves developer focus, and enables a modular architecture.
+Producer-consumer relationships are common throughout software projects, enabling a modular and scalable architecture.
+Adhering to these principles, while avoiding 'hacks' that compromise the intended separation of concerns, is essential for building maintainable and adaptable systems.
+Isolating functionalities improves code quality and developer productivity.
+
+Developers who write imperative code should prioritize solutions to simplify the work for writing declarative code and make that task as easy as possible.
+
+| Feature | Imperative | Declarative |
+|---|---|---|
+| Focus | How to do something | What to do |
+| Control Flow | Explicitly managed by the programmer | Implicitly managed by the system |
+| State Management | Programmer is responsible for state | State is managed automatically |
+| Abstraction Level | Lower-level, more control over execution | Higher-level, more abstract |
+
+
+### Declarative and the domain
+Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case. To write effective domain code, developers need a understanding of the domain itself. While this can be manageable for simple domains, it's less appealing for developers who prefer coding over domain expertise.
+
+Declarative logic might not be general-purpose code at all, that is often the goal. Browsers have HTML and CSS to display content, databases have SQL, programing editors might be configurable with XML or JSON. Scripting is another approach, like Lua and Python, are frequently used to implement game logic and scientific computations, respectively. These languages offer a flexible and efficient way to automate tasks and create dynamic applications.    
+
+Developing software, it's important to consider future maintenance. Declarative programming paradigms should be easy and flexible to change, even end-users can sometimes adapt through declarative configurations.
+
+### Imperative code, don't destroy it
+Imperative programming, which focuses on how to solve a problem, the opposite of declarative programming. 
+It's very important to know this because seemingly minor modification to imperative code, such as adding domain-specific logic, can unintentionally compromise its reusability.  
+Not knowing how to maintain general-purpose imperative code will destroy it, and this happens quickly.
+
+#### It's not rocket science
+It shouldn’t be that difficult to understand though, some domains have incredibly steep learning curves. It takes years of focused study just to gain a basic understanding. How feasible is it for a developer to acquire the necessary knowledge to create practical software solutions in such complex areas? Other domains, while perhaps less complex, may necessitate separation due to factors like frequent changes, evolving regulations, or intricate dependencies. For instance, the sheer volume of interconnected threads in certain systems can make it nearly impossible for developers to fully grasp their relationships.  
+Or building applications for a wide audience demands a flexible approach. You must anticipate a variety of user needs and design the software to accommodate them. A one-size-fits-all solution is often not feasible, but maintaining multiple codebases for each customer is unsustainable.  
