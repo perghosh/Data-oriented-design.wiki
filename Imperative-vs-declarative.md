@@ -28,17 +28,17 @@ can inadvertently disrupt the established flow and undermine the overall efficie
 Codebases lacking a well-defined structure, riddled with numerous dependencies, or deeply intertwined with a complex domain are notoriously difficult to maintain.
 The primary challenge arises not from the code's inherent complexity, but from the intricate web of dependencies and the challenges of managing interactions between the various components that constitute the final system.
 
-#### Hacks
+### Hacks
 Most developers knows about the term "hack". A 'hack' in programming typically refers to a solution applied inappropriately. The issue often lies not with the solution itself, but rather with its placement within the codebase.  
 
 ## Moving parts, where to place logic, domain vs general code.
 
 Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
 
-While the terms 'declarative' and 'imperative' may not always provide a precise categorization, it highlights the importance of separating concerns within software systems.
-The concept of separating concerns within software systems is fundamental, regardless of domain complexity.
+While the terms 'declarative' and 'imperative' may not always provide a precise categorization, if there is a requirement for domain knowledge to work in code it highlights the importance of separating concerns within software systems.
+The concept of separating concerns within software systems is fundamental, regardless of domain complexity. And if the domain is to hard, it's impossible.
 
-This division of labor enhances structure, improves developer focus, and enables a modular architecture.
+Division of labor enhances structure, improves developer focus, and enables a modular architecture.
 Producer-consumer relationships are common throughout software projects, enabling a modular and scalable architecture.
 Adhering to these principles, while avoiding 'hacks' that compromise the intended separation of concerns, is essential for building maintainable and adaptable systems.
 Isolating functionalities improves code quality and developer productivity.
