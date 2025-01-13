@@ -15,7 +15,7 @@ Computers, at their core, operate on machine code, a language far from human und
 This involves a complex interplay between hardware, operating systems, development environments, components, applications, documentation, and ultimately, the end user. 
 Unlike the linear progression of food, software development involves intricate overlaps and feedback loops, making it a highly dynamic and non-linear process.
 
-Software refinement is also inherently costly and carries significant risks. Key considerations include technical debt, software usability, need for adaptations, effective knowledge transfer and documentation.
+Software refinement is also inherently costly and carries significant risks. Key considerations include technical debt, software usability, need for adaptations, effective knowledge transfer and documentation etc.
 
 Framing the software refinement process through the lenses of **imperative and declarative** approaches may help to get better understanding.
 Provide a valuable framework for decision-making at each step, helping to improve the final outcome.
@@ -25,7 +25,7 @@ This not only disrupts the carefully coordinated efforts of the kitchen staff bu
 Such individual actions, if repeated by multiple guests, would quickly lead to chaos. In a well-defined and optimized work process, if intervened, even with the best of intentions,
 can inadvertently disrupt the established flow and undermine the overall efficiency of the system.
 
-Codebases lacking a well-defined structure, riddled with numerous dependencies, or deeply intertwined with a complex domain are notoriously difficult to maintain.
+Codebases lacking a well-defined structure, riddled with numerous dependencies, or deeply intertwined with a complex domain are notoriously difficult to maintain beacause its a mess.
 The primary challenge arises not from the code's inherent complexity, but from the intricate web of dependencies and the challenges of managing interactions between the various components that constitute the final system.
 
 ### Hacks
@@ -33,10 +33,14 @@ Most developers knows about the term "hack". A 'hack' in programming typically r
 
 ## Moving parts, where to place logic, domain vs general code.
 
-Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
+The domain is a important factor in software development, given that software's primary function is to solve problems within a specific domain.
 
+Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
 While the terms 'declarative' and 'imperative' may not always provide a precise categorization, if there is a requirement for domain knowledge to work in code it highlights the importance of separating concerns within software systems.
-The concept of separating concerns within software systems is fundamental, regardless of domain complexity. If the domain is to hard and mixed in code, it's impossible.
+If the domain is to advanced and mixed in code, it's may be impossible to work with in it.
+While the domain may be learnable, it places a considerable cognitive burden on developers, forcing them to memorize and understand unfamiliar logic, which can be mentally taxing.
+
+By leveraging the distinction between imperative and declarative (producer-consumer) code, we can isolate and simplify development tasks, potentially reducing the reliance on in-depth domain expertise.
 
 Division of labor enhances structure, improves developer focus, and enables a modular architecture.
 Producer-consumer relationships are common throughout software projects, enabling a modular and scalable architecture.
@@ -54,7 +58,7 @@ Developers who write imperative code should prioritize solutions to simplify the
 
 
 ### Declarative and the domain
-Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case within the domain. To write effective domain code, developers need a understanding of the domain itself. While this can be manageable for simple domains, it's less appealing for developers who prefer coding over domain expertise.
+Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case within the domain. 
 
 Declarative logic might not be general-purpose code at all, that is often the goal. Browsers have HTML and CSS to display content, databases have SQL, programing editors might be configurable with XML or JSON. Scripting is another approach, like Lua and Python, are frequently used to implement game logic and scientific computations, respectively. These languages offer a flexible and efficient way to automate tasks and create dynamic applications.    
 
@@ -68,3 +72,9 @@ Not knowing how to maintain general-purpose imperative code will destroy it, and
 #### It's not rocket science
 It shouldn’t be that difficult to understand though, some domains have incredibly steep learning curves. It takes years of focused study just to gain a basic understanding. How feasible is it for a developer to acquire the necessary knowledge to create practical software solutions in such complex areas? Other domains, while perhaps less complex, may necessitate separation due to factors like frequent changes, evolving regulations, or intricate dependencies. For instance, the sheer volume of interconnected threads in certain systems can make it nearly impossible for developers to fully grasp their relationships.  
 Or building applications for a wide audience demands a flexible approach. You must anticipate a variety of user needs and design the software to accommodate them. A one-size-fits-all solution is often not feasible, but maintaining multiple codebases for each customer is unsustainable.  
+
+
+## How to spot problems
+- The level of difficulty in maintaining code can depend on how tightly coupled it is to the specific domain. Identifying code sections that interact with long-term storage like disks. If this data handling logic is domain-specific, it's a sign the domain knowledge might be pervasive throughout the codebase. This can make changes more complex down the line.  
+- The difficulty in tracing the flow of data in code should be considered a warning sign. It often suggests that data is scattered throughout the codebase, making it challenging to understand and maintain.
+- Methods that perform multiple, unrelated tasks (lack of separation of concerns) significantly hinder code maintainability. Refactoring and making behavioral changes become significantly more challenging.
