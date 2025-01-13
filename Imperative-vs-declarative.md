@@ -35,9 +35,9 @@ Most developers knows about the term "hack". A 'hack' in programming typically r
 
 The domain is a important factor in software development, given that software's primary function is to solve problems within a specific domain.
 
-Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.
-While the terms 'declarative' and 'imperative' may not always provide a precise categorization, if there is a requirement for domain knowledge to work in code it highlights the importance of separating concerns within software systems.
-If the domain is to advanced and mixed in code, it's may be impossible to work with in it.
+Requiring developers to understand a specific domain before they can effectively code can significantly hinder productivity. In some cases, the domain knowledge required may be so specialized that it becomes impossible to find developers.  
+While the terms 'declarative' and 'imperative' may not always provide a precise categorization, if there is a requirement for domain knowledge to work in code it highlights the importance of separating concerns within software systems. Domain logic is tightly coupled to the code makes the code harder to maintain.  
+If the domain is to advanced and mixed in code, it's may be impossible to work with in it.  
 While the domain may be learnable, it places a considerable cognitive burden on developers, forcing them to memorize and understand unfamiliar logic, which can be mentally taxing.
 
 By leveraging the distinction between imperative and declarative (producer-consumer) code, we can isolate and simplify development tasks, potentially reducing the reliance on in-depth domain expertise.
