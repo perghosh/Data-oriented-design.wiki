@@ -63,7 +63,7 @@ Declarative code typically manages domain-specific logic. This code is often har
 
 Declarative logic might not be general-purpose code at all, that is often the goal. Browsers have HTML and CSS to display content, databases have SQL, programing editors might be configurable with XML or JSON. Scripting is another approach, like Lua and Python, are frequently used to implement game logic and scientific computations, respectively. These languages offer a flexible and efficient way to automate tasks and create dynamic applications.    
 
-Developing software, it's important to consider future maintenance. Declarative programming paradigms should be easy and flexible to change, even end-users can sometimes adapt through declarative configurations.
+Developing software, it's important to consider future maintenance. Declarative programming paradigms should be easy and flexible to change, even end-users can sometimes modify software behavior using declarative configurations.
 
 ### Imperative code, don't destroy it
 Imperative programming, which focuses on how to solve a problem, the opposite of declarative programming. 
