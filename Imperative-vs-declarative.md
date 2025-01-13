@@ -79,3 +79,6 @@ Or building applications for a wide audience demands a flexible approach. You mu
 - The level of difficulty in maintaining code can depend on how tightly coupled it is to the specific domain. Identifying code sections that interact with long-term storage like disks. If this data handling logic is domain-specific, it's a sign the domain knowledge might be pervasive throughout the codebase. This can make changes more complex down the line.  
 - The difficulty in tracing the flow of data in code should be considered a warning sign. It often suggests that data is scattered throughout the codebase, making it challenging to understand and maintain.
 - Methods that perform multiple, unrelated tasks (lack of separation of concerns) significantly hinder code maintainability. Refactoring and making behavioral changes become significantly more challenging.
+- Coupling, coupling presents a significant challenge, requiring more thorough investigation. It describes source code that is difficult to modify due to its extensive interdependencies with other parts of the system.
+
+Don't ignore problems. They tend to worsen if left unaddressed. While quick fixes are sometimes unavoidable, prioritize finding long-term solutions is important.
