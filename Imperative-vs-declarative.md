@@ -45,18 +45,10 @@ By leveraging the distinction between imperative and declarative (producer-consu
 
 Division of labor enhances structure, improves developer focus, and enables a modular architecture.
 Producer-consumer relationships are common throughout software projects, enabling a modular and scalable architecture.
-Adhering to these principles, while avoiding 'hacks' that compromise the intended separation of concerns, is essential for building maintainable and adaptable systems.
+Adhering to these principles, avoiding 'hacks' that compromise the intended separation of concerns, is essential for building maintainable and adaptable systems.
 Isolating functionalities improves code quality and developer productivity.
 
-Developers who write imperative code should prioritize solutions to simplify the work for writing declarative code and make that task as easy as possible.
-
-| Feature | Imperative | Declarative |
-|---|---|---|
-| Focus | How to do something | What to do |
-| Control Flow | Explicitly managed by the programmer | Implicitly managed by the system |
-| State Management | Programmer is responsible for state | State is managed automatically |
-| Abstraction Level | Lower-level, more control over execution | Higher-level, more abstract |
-
+Developers who write imperative code should prioritize solutions to simplify the work for writing declarative code and make that task as easy as possible. Remember that imperative is the producer and declarative is the consumer.
 
 ### Declarative and the domain
 Declarative code typically manages domain-specific logic. This code is often hardcoded, meaning it's tailored to a specific use case within the domain. 
