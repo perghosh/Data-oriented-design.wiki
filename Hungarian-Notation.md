@@ -2,15 +2,15 @@ Why Hungarian?
 
 The Benefits of Hungarian Notation are many.
 
-Hungarian Notation, a system of prefixes added to variable names to indicate their data type (e.g., 'i' for integer, 'str' for string), offers several advantages:
+Hungarian Notation, a system of prefixes, postfixes and other markers to describe code for developers, it offers several advantages:
 
-- Increased Development Speed: By clearly indicating variable types or use, Hungarian Notation accelerates development, especially in large projects.
-- Reduced Errors: It minimizes the risk of using variables incorrectly, leading to unexpected behavior and debugging challenges.
-- Improved Code Readability: The explicit prefixes enhance code clarity, making it easier for developers to understand and maintain the codebase.
-- Enhanced Collaboration: Hungarian Notation fosters better teamwork by establishing a consistent naming convention across the project.
-- Simplified Code Reviews: It streamlines code reviews by making it easier for reviewers to quickly grasp the intended use of variables.
-- Reduced Cognitive Load: By providing immediate visual cues about variable types, Hungarian Notation reduces the mental effort required to understand and work with the code.
-- Faster decision-making, as developers spend less time deliberating over variable names.
+- **Increased Development Speed:** By clearly defining variables, including their type or purpose, developers can more easily read and understand the code.
+- **Reduced Errors:** It minimizes the risk of using variables incorrectly
+- **Clarity:** The explicit prefixes enhance code meaning.
+- **Enhanced Collaboration:** Hungarian Notation fosters better teamwork by establishing a consistent naming convention across the project.
+- **Simplify Code Reviews:** It streamlines code reviews by making it easier for reviewers.
+- **Reduced Cognitive Load:** By providing immediate visual cues about variable types.
+- **Faster decision-making:** as developers spend less time deliberating over variable names.
 
 
 ## Styleguide used in this repo
