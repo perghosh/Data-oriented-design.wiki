@@ -12,6 +12,18 @@ Hungarian Notation, a system of prefixes, postfixes and other markers to describ
 - **Reduced Cognitive Load:** By providing immediate visual cues about variable types.
 - **Faster decision-making:** as developers spend less time deliberating over variable names.
 
+[From Microsoft: Hungarian Notation](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-6.0/aa260976(v=vs.60))
+*Quote*
+> This monograph is intended to give you the flavor of the major ideas behind the conventions.  
+> When confronted with the need for a new name in a program, a good programmer will generally consider the following factors to reach a decision:  
+> 1. Mnemonic value—so that the programmer can remember the name.
+> 2. Suggestive value—so that others can read the code.
+> 3. "Consistency"—this is often viewed as an aesthetic idea, yet it also has to do with the information efficiency of the program text. Roughly speaking, we want similar names for similar quantities.
+> 4. Speed of the decision—we cannot spend too much time pondering the name of a single quantity, nor is there time for typing and editing extremely long variable names.
+
+Note: **Mnemonic value—so that the programmer can remember the name.**.  
+Why write code for non-developers?  
+
 
 ## Styleguide used in this repo
 
