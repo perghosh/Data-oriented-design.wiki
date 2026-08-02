@@ -57,7 +57,7 @@ CThisIsAVeryLongClassNameToShowAbbriviation TIAVLCNTSA;
 Note that in situations where type is so "strange" that is difficult to select proper name then end name with `_`. Ending with _ (underscore) means that you can name it to whatever you want.
 
 **Scope**
-| Prefix | Description | Sample |
+| Sufix | Description | Sample |
 | ------------ | ----------- | ------ |
 | *`_g` | **global reach**, global methods and variables | `CApplication* papplication_g;` |
 | *`_s` | **static**, like free functions and static variables within objects and methods with file scope | `static std::string m_stringCity_s;` |
